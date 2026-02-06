@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Product list with cart</title>
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .container {
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: row;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: hsl(20, 50%, 98%);
+      }
+      .box-1 img {
+        width: 230px;
+        border-radius: 12px;
+        position: relative;
+        margin-bottom: 30px;
+        box-sizing: border-box;
+      }
+      .box-1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        gap: 5px;
+      }
+      .box-1 button.btn {
+        border: 1px solid hsl(14, 86%, 42%);
+        background-color: hsl(14, 86%, 42%);
+        color: white;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+      }
+      .box-1 button.btn img {
+        width: 17px;
+        margin-top: 29px;
+        margin-left: -10px;
+      }
+
+      .box-1 button {
+        width: 150px;
+        height: 40px;
+        display: flex;
+        border: 1px solid gray;
+        background-color: white;
+        flex-direction: row;
+        justify-items: center;
+        padding-left: 20px;
+        gap: 10px;
+        font-weight: 600;
+        border-radius: 50px;
+        align-items: center;
+        position: absolute;
+        margin-top: 110px;
+        margin-left: 35px;
+      }
+      .box-1 button img {
+        width: 20px;
+      }
+      .box-1 span {
+        color: gray;
+        margin: 0;
+      }
+      .box-1 h3 {
+        margin: 0%;
+      }
+      .box-1 h2 {
+        color: hsl(14, 86%, 42%);
+        margin: 0;
+        font-size: 20px;
+      }
+      .container-1 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        gap: 30px;
+      }
+      .row-1 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+      }
+      .container-2 {
+        width: 300px;
+        background-color: rgb(255, 255, 255);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding: 30px 80px;
+        border-radius: 12px;
+        transform: scale(0.9);
+        margin-left: 30px;
+        margin-top: 20px;
+      }
+      .container-2 h1 {
+        margin-left: -185px;
+        color: hsl(14, 86%, 42%);
+        transform: translateY(-23px);
+        font-size: 25px;
+      }
+      .hover {
+        border: 3px solid hsl(14, 86%, 42%);
+        border-radius: 12px;
+      }
+      .quantity {
+        transform: translateX(-5px);
+      }
+      .hid {
+        display: none;
+      }
+      .bold {
+        font-weight: 900;
+      }
+      .second {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .c {
+        background-color: hsl(14, 86%, 42%);
+        padding: 15px;
+        border-radius: 50px;
+        border: none;
+        color: white;
+      }
+      .big {
+        display: flex;
+        flex-direction: column;
+      }
+      .second {
+        width: 372px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 20px;
+        background-color: white;
+        transform: translateY(-30px);
+        /* transform: translateX(55px); */
+        border-radius: 10px;
+        margin-left: 55px;
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="container-1">
+        <h1>Desserts</h1>
+        <div class="row-1">
+          <div class="box-1">
+            <img src="assets/images/image-waffle-desktop.jpg" alt="" />
+            <button>
+              <img
+                style="transform: translateY(15px)"
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+              />
+              <p style="margin: 0%">Add to Cart</p>
+            </button>
+            <span>Waffle</span>
+            <h3>Waffle with Berries</h3>
+            <h2>$6.50</h2>
+          </div>
+          <div class="box-1">
+            <img src="assets/images/image-creme-brulee-desktop.jpg" alt="" />
+            <button>
+              <img
+                style="transform: translateY(15px)"
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+              />
+              <p style="margin: 0%">Add to Cart</p>
+            </button>
+            <span>Crème Brûlée</span>
+            <h3>Vanilla Bean Crème Brûlée</h3>
+            <h2>$7.00</h2>
+          </div>
+          <div class="box-1">
+            <img src="assets/images/image-macaron-desktop.jpg" alt="" />
+            <button>
+              <img
+                style="transform: translateY(15px)"
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+              />
+              <p style="margin: 0%">Add to Cart</p>
+            </button>
+            <span>Macaron</span>
+            <h3>Macaron Mix of Five</h3>
+            <h2>$8.00</h2>
+          </div>
+        </div>
+        <div class="row-1">
+          <div class="box-1">
+            <img src="assets/images/image-tiramisu-desktop.jpg" alt="" />
+            <button>
+              <img
+                style="transform: translateY(15px)"
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+              />
+              <p style="margin: 0%">Add to Cart</p>
+            </button>
+            <span>Tiramisu</span>
+            <h3>Classic Tiramisu</h3>
+            <h2>$5.50</h2>
+          </div>
+          <div class="box-1">
+            <img src="assets/images/image-baklava-desktop.jpg" alt="" />
+            <button>
+              <img
+                style="transform: translateY(15px)"
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+              />
+              <p style="margin: 0%">Add to Cart</p>
+            </button>
+            <span>Baklava</span>
+            <h3>Pistachio Baklava</h3>
+            <h2>4.00</h2>
+          </div>
+          <div class="box-1">
+            <img src="assets/images/image-meringue-desktop.jpg" alt="" />
+            <button>
+              <img
+                style="transform: translateY(15px)"
+                src="assets/images/icon-add-to-cart.svg"
+                alt=""
+              />
+              <p style="margin: 0%">Add to Cart</p>
+            </button>
+            <span>Pie</span>
+            <h3>Lemon Meringue Pie</h3>
+            <h2>$5.00</h2>
+          </div>
+        </div>
+      </div>
+      <div class="big">
+        <div class="container-2">
+          <h1>Your Cart <span>(0)</span></h1>
+          <div class="hif">
+            <img src="assets/images/illustration-empty-cart.svg" alt="" />
+            <p>Your added items will appear here</p>
+          </div>
+        </div>
+        <div class="second">
+          <div
+            style="
+              display: flex;
+              flex-direction: row;
+              align-items: center;
+              justify-content: space-between;
+              border-top: 1.5px solid rgb(192, 191, 191);
+            "
+            class=""
+          >
+            <p>Order Total</p>
+            <p class="totalPrice" style="font-size: 30px">$5</p>
+          </div>
+          <button class="c">Confirm Order</button>
+        </div>
+      </div>
+    </div>
+    <script>
+      let btns = document.querySelectorAll(".box-1 button");
+
+      for (let i = 0; i < btns.length; i++) {
+        const btn = btns[i];
+        btn.addEventListener("click", function () {
+          if (btn.classList.contains("btn")) return;
+          btn.classList.add("btn");
+          const img = btn.parentElement.querySelector("img");
+          img.classList.add("hover");
+
+          btn.innerHTML = `
+                  <img class='minus' src="assets/images/icon-decrement-quantity.svg" alt="" />
+                  <p class="quantity" style="margin: 0; font-size: 15px">1</p>
+                  <img class='plus' src="assets/images/icon-increment-quantity.svg" alt="" />
+                `;
+
+          let box = document.createElement("div");
+          let second = document.querySelector(".second");
+          second.style.display = "flex";
+          const boxFirst = btn.parentElement;
+          let name = boxFirst.querySelector("h3").textContent;
+          let num = boxFirst.querySelector("h2").textContent;
+          let hif = document.querySelector(".hif");
+          hif.classList.add("hid");
+          let container = document.querySelector(".container-2");
+          box.innerHTML = `
+                  <div
+              class="container-2"
+              style="
+                display: flex;
+                flex-direction: column;
+                justify-content: start;
+                align-items: start;
+              "
+            >
+
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: center;
+                  align-items: start;
+                "
+              >
+                <h3 style="margin: 0"> ${name} </h3>
+                <div
+                  style="
+                  width:250px;
+                  padding:10px;
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: start;
+                    align-items: center;
+                    gap: 20px;
+                    border-bottom:1.5px solid  rgb(220, 220, 220);
+                  "
+                >
+                  <p class="count" style="margin: 0 ;color: hsl(14, 86%, 42%);">1x</p>
+                  <p class="price" style="margin: 0">${num}</p>
+                  <p class="resultprice" style="margin: 0"><b>${num}</b></p>
+                </div>
+              </div>
+            </div>
+
+                `;
+          let plus = btn.querySelector(".plus");
+          let minus = btn.querySelector(".minus");
+          let quantity = btn.querySelector(".quantity");
+          let counter = 1;
+
+          plus.addEventListener("click", function (stop) {
+            stop.stopPropagation();
+            counter++;
+            quantity.textContent = counter;
+            count.textContent = counter + "x";
+            resultprice.textContent = Number(price.textContent * counter);
+            let cleanPrice = parseFloat(price.textContent.replace("$", ""));
+            resultprice.textContent = "$" + cleanPrice * counter;
+          });
+
+          minus.addEventListener("click", function (stop) {
+            stop.stopPropagation();
+            if (counter > 1) counter--;
+            quantity.textContent = counter;
+            count.textContent = counter + "x";
+            resultprice.textContent = Number(price.textContent * counter);
+
+            let cleanPrice = parseFloat(price.textContent.replace("$", ""));
+            resultprice.textContent = "$" + cleanPrice * counter;
+            resultprice.classList(".bold");
+            let totalPrice = document.querySelector(".totalPrice");
+            totalPrice.textContent = resultprice.textContent;
+          });
+
+          container.appendChild(box);
+          let count = box.querySelector(".count");
+          // count.textContent = quantity.textContent + "x";
+          let price = box.querySelector(".price");
+          let resultprice = box.querySelector(".resultprice");
+          let totalPrice = document.querySelector(".totalPrice");
+          totalPrice.textContent = Number(resultprice.textContent * counter);
+        });
+      }
+    </script>
+  </body>
+</html>
